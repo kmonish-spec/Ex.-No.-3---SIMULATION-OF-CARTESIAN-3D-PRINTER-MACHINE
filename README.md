@@ -60,8 +60,8 @@
 
 ## Output:
 
-### Name: Rohith Krishna K
-### Register Number: 26010888
+### Name: Monish.k
+### Register Number: 26018016
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
